@@ -1,0 +1,13 @@
+BEGIN 1:memory_controller:fast:work
+    local_x :  1:tb_gpmac:fast:work
+    valid_px :  1:tb_gpmac:fast:work
+    local_y :  1:tb_gpmac:fast:work
+    state_reg :  1:tb_gpmac:fast:work
+END 
+BEGIN 1:register_file:fast:work
+    regs :  1:tb_gpmac:fast:work
+END 
+BEGIN 1:main_controller:fast:work
+    global_x :  1:tb_gpmac:fast:work
+    global_y :  1:tb_gpmac:fast:work
+END 

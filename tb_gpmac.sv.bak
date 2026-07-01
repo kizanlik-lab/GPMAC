@@ -1,0 +1,12 @@
+`timescale 1ns / 1ps
+
+tb_gpmac ();
+
+		logic        clk, rst;
+
+		// Configuration Bus Interface
+		logic  [3:0] cfg_addr;
+		logic [31:0] cfg_wdata;
+		logic        cfg_wen;
+		logic [31:0] cfg_rdata;
+		logic        cfg_ren;        

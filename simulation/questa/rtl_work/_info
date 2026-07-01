@@ -1,0 +1,434 @@
+m255
+K4
+z2
+!s12c _opt1
+Z0 !s99 nomlopt
+!s12c _opt
+R0
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa
+T_opt
+!i145 1
+!i144 0
+!s110 1779133020
+V4oWlK8PL0zl:`aNU;@Jji0
+04 8 4 work tb_gpmac fast 0
+=1-e8b0c5b954bf-6a0b6a5c-185-5a50
+R0
+Z2 !s12f OEM100
+Z3 !s12b OEM100
+!s124 OEM10U10 
+Z4 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z5 tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+Z6 OL;O;2025.2;82
+R1
+T_opt1
+!i145 1
+!i144 0
+!s110 1779134758
+VG`6?oH3kPiZ@h`lO:I;Ei3
+04 6 4 work tb_top fast 0
+=1-e8b0c5b954bf-6a0b7125-36f-5488
+R0
+R2
+R3
+!s124 OEM10U14 
+R4
+o-quiet -auto_acc_if_foreign -work work -L altera_mf_ver -L lpm_ver +acc
+R5
+n@_opt1
+R6
+vbram_cache
+Z7 2C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv
+Z8 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z9 !s110 1779132917
+!i10b 1
+!s100 8IkjI680`6bD=WeVCFePa3
+Im^OPhU@J6Z:e[8oJ;T`j02
+S1
+R1
+Z10 w1778970741
+Z11 8C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv
+Z12 FC:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv
+!i122 5
+L0 1 28
+Z13 VDg1SIo80bB@j0V0VzS_@n1
+Z14 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z15 !s108 1779132917.000000
+Z16 !s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv|
+Z17 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv|
+!i113 0
+Z18 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z19 !s92 -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z20 tCvgOpt 0 defaultOptions 1085333592
+vcore_unit
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv
+R8
+Z21 !s110 1779132916
+!i10b 1
+!s100 HXJ;aB[7m=jja_mL1SmHC1
+InURfYV;P31e1R1GdE9HEA3
+S1
+R1
+w1779119065
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv
+!i122 0
+L0 1 169
+R13
+R14
+r1
+!s85 0
+31
+Z22 !s108 1779132916.000000
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv|
+!i113 0
+R18
+R19
+R20
+vgpmac
+2../../gpmac.sv
+R8
+Z23 !s110 1779133019
+!i10b 1
+!s100 MJE[NBZ?`1<D`4X0BabU<1
+I9]]NF>5GzY6`[IUYG^baj2
+S1
+R1
+w1778970710
+8../../gpmac.sv
+F../../gpmac.sv
+!i122 17
+L0 1 234
+R13
+R14
+r1
+!s85 0
+31
+Z24 !s108 1779133019.000000
+!s107 ../../gpmac.sv|
+!s90 -reportprogress|300|-sv|../../gpmac.sv|
+!i113 0
+Z25 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R20
+vgpmac_uart_bridge
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv
+R8
+R9
+!i10b 1
+!s100 lg[Id9PYJn>9<HNPNe5>51
+I2Xm7fiQ[CNC:N=WnOHRBQ0
+S1
+R1
+w1779115513
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv
+!i122 8
+L0 1 253
+R13
+R14
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv|
+!i113 0
+R18
+R19
+R20
+vmain_controller
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv
+R8
+R9
+!i10b 1
+!s100 VMzzd^Ei93UAFY218c:gN2
+IP<GWzAYB2e_[egY4iBa<83
+S1
+R1
+w1779116632
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv
+!i122 3
+L0 1 197
+R13
+R14
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv|
+!i113 0
+R18
+R19
+R20
+vmain_ram
+R7
+R8
+R9
+!i10b 1
+!s100 1D<?G;0l;m>:KZL:;cXl10
+I3o0QDakla^ZBZ_cmJ;:?T3
+S1
+R1
+R10
+R11
+R12
+!i122 5
+L0 70 41
+R13
+R14
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R18
+R19
+R20
+vmemory_controller
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv
+R8
+R9
+!i10b 1
+!s100 g5m7nNW<9kITJV]nO31Nk3
+IYAV>2W=h@;2n3LYXHmbQC1
+S1
+R1
+w1778970665
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv
+!i122 7
+L0 1 281
+R13
+R14
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv|
+!i113 0
+R18
+R19
+R20
+vregister_file
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv
+R8
+R9
+!i10b 1
+!s100 AEm]B9zcX6AoUN7hA]X=21
+IS[8EJf=bT9A77>Gm6RdQV2
+S1
+R1
+w1779116867
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv
+!i122 4
+L0 1 75
+R13
+R14
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv|
+!i113 0
+R18
+R19
+R20
+vtb_gpmac
+2../../tb_gpmac.sv
+R8
+R23
+!i10b 1
+!s100 aTA153zYO8INcKg0W8_=W0
+I]fhC]IUF<5S@HQU<F2zK^0
+S1
+R1
+w1779133014
+8../../tb_gpmac.sv
+F../../tb_gpmac.sv
+!i122 18
+L0 3 125
+R13
+R14
+r1
+!s85 0
+31
+R24
+!s107 ../../tb_gpmac.sv|
+!s90 -reportprogress|300|-sv|../../tb_gpmac.sv|
+!i113 0
+R25
+R20
+vtb_top
+2../../tb_top.sv
+R8
+Z26 !s110 1779134757
+!i10b 1
+!s100 Fn86PMIhfPVSX=;SSOHAj0
+IaRNON_o96RQ<?P]n^JAFU1
+S1
+R1
+w1779134747
+8../../tb_top.sv
+F../../tb_top.sv
+!i122 22
+L0 3 160
+R13
+R14
+r1
+!s85 0
+31
+Z27 !s108 1779134757.000000
+!s107 ../../tb_top.sv|
+!s90 -reportprogress|300|-sv|../../tb_top.sv|
+!i113 0
+R25
+R20
+vtile_cache
+R7
+R8
+R9
+!i10b 1
+!s100 [eW`G]giBCQcLdAjZBS4h2
+IDS[6@8D=0;?PZNkb0HPTk0
+S1
+R1
+R10
+R11
+R12
+!i122 5
+L0 30 39
+R13
+R14
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R18
+R19
+R20
+vtile_controller
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv
+R8
+R9
+!i10b 1
+!s100 =YK=i1NYh8c^mUo_MU23m0
+IK:]_Vaa_NTEfSg`4G5]F20
+S1
+R1
+w1778968587
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv
+!i122 2
+L0 1 147
+R13
+R14
+r1
+!s85 0
+31
+R22
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv|
+!i113 0
+R18
+R19
+R20
+vtop
+2../../top.sv
+R8
+R26
+!i10b 1
+!s100 KcNSEZbRlPZ[K8O5mEZJ>1
+I5k0_ZIfAK;[VBH;S5S8W_0
+S1
+R1
+w1778984617
+8../../top.sv
+F../../top.sv
+!i122 21
+L0 1 92
+R13
+R14
+r1
+!s85 0
+31
+R27
+!s107 ../../top.sv|
+!s90 -reportprogress|300|-sv|../../top.sv|
+!i113 0
+R25
+R20
+vuart_transceiver
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv
+R8
+!s110 1779132918
+!i10b 1
+!s100 `I0a7W46ZF36KGlh4ic@Y3
+IAdB188gabhZc09?V_j;Q91
+S1
+R1
+w1778980806
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv
+!i122 9
+L0 1 174
+R13
+R14
+r1
+!s85 0
+31
+!s108 1779132918.000000
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv|
+!i113 0
+R18
+R19
+R20
+vwindow_controller
+2C:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv
+R8
+R21
+!i10b 1
+!s100 9DM13j:RiPe8JkzbIQ2kX1
+INCe[K>b4KcI6j15;biJN92
+S1
+R1
+w1778968542
+8C:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv
+FC:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv
+!i122 1
+L0 1 203
+R13
+R14
+r1
+!s85 0
+31
+R22
+!s107 C:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project|C:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv|
+!i113 0
+R18
+R19
+R20

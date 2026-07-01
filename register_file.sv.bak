@@ -1,0 +1,33 @@
+module register_file (
+		// System Signals
+		input  logic       		 clk, rst,
+		
+		// Simple Bus Interface
+		input  logic 		 [4:0] bus_addr,
+		input  logic		[31:0] bus_wr_data,
+		input  logic       		 bus_wr_en,
+		output logic       		 bus_rd_data,
+
+		// System Status
+		input  logic        		 sys_busy,
+		input  logic        		 sys_done,
+		
+		// System Control & Config
+		output logic        		 start_sys,
+		output logic  		 [3:0] filter_size,
+		output logic  		 [1:0] stride,
+		output logic  		 [1:0] opcode,
+		output logic        		 sature_en,
+		output logic        		 relu_en,
+		output logic  		 [3:0] shift_amount,
+		
+		// Memory & Dimensions
+		output logic  		 [9:0] global_width,
+		output logic  		 [9:0] global_height,
+		output logic 		 [31:0] base_addr_data,
+		output logic 		 [31:0] base_addr_result,
+		
+		// Weights
+		output logic signed  [7:0] weights_out [8:0]
+
+);

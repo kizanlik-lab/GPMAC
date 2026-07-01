@@ -1,0 +1,17 @@
+module uart_transceiver #(
+		parameter CLK_FREQ  = 50_000_000,
+		parameter BAUD_RATE = 115200
+)(
+		input logic clk, rst,
+		
+		// RX PORT
+		input  logic       rx,
+		output logic [7:0] rx_data,
+		output logic       rx_valid,
+		
+		// TX PORT
+		input  logic [7:0] tx_data,
+		input  logic       tx_valid,
+		output logic       tx_ready,
+		output logic       tx
+);

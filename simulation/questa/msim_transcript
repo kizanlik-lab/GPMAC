@@ -1,0 +1,479 @@
+# Reading pref.tcl
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do GPMAC_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work rtl_work 
+# ** Note: (vmap-220) 'c:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# Copying c:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:16 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module core_unit
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv(13): (vlog-13314) Defaulting port 'data_in' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv(14): (vlog-13314) Defaulting port 'weight_in' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+# 
+# Top level modules:
+# 	core_unit
+# End time: 22:35:16 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:16 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/window_controller.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module window_controller
+# 
+# Top level modules:
+# 	window_controller
+# End time: 22:35:16 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:16 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/tile_controller.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tile_controller
+# 
+# Top level modules:
+# 	tile_controller
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:17 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/main_controller.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module main_controller
+# 
+# Top level modules:
+# 	main_controller
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:17 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/register_file.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module register_file
+# 
+# Top level modules:
+# 	register_file
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:17 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module bram_cache
+# -- Compiling module tile_cache
+# -- Compiling module main_ram
+# 
+# Top level modules:
+# 	bram_cache
+# 	tile_cache
+# 	main_ram
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:17 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module gpmac
+# 
+# Top level modules:
+# 	gpmac
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:17 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory_controller.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module memory_controller
+# 
+# Top level modules:
+# 	memory_controller
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:17 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/gpmac_uart_bridge.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module gpmac_uart_bridge
+# 
+# Top level modules:
+# 	gpmac_uart_bridge
+# End time: 22:35:17 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:18 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module uart_transceiver
+# 
+# Top level modules:
+# 	uart_transceiver
+# End time: 22:35:18 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project {C:/Users/ahmet/AppData/Local/quartus/Term_Project/top.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:18 on May 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/ahmet/AppData/Local/quartus/Term_Project" C:/Users/ahmet/AppData/Local/quartus/Term_Project/top.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:35:18 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+do sim_gpmac.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:30 on May 18,2026
+# vlog -reportprogress 300 -sv ../../gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module gpmac
+# 
+# Top level modules:
+# 	gpmac
+# End time: 22:35:30 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:30 on May 18,2026
+# vlog -reportprogress 300 -sv ../../tb_gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_gpmac
+# 
+# Top level modules:
+# 	tb_gpmac
+# End time: 22:35:30 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -voptargs=""+acc"" work.tb_gpmac 
+# Start time: 22:35:30 on May 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Error (suppressible): ../../tb_gpmac.sv(83): (vopt-7063) Failed to find 'uut' in hierarchical name 'uut.r1.reg_array'.
+#         Region: tb_gpmac
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_gpmac.do PAUSED at line 8
+do sim_gpmac.do
+# End time: 22:35:58 on May 18,2026, Elapsed time: 0:00:28
+# Errors: 1, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:58 on May 18,2026
+# vlog -reportprogress 300 -sv ../../gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module gpmac
+# 
+# Top level modules:
+# 	gpmac
+# End time: 22:35:58 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:35:58 on May 18,2026
+# vlog -reportprogress 300 -sv ../../tb_gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_gpmac
+# 
+# Top level modules:
+# 	tb_gpmac
+# End time: 22:35:58 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -voptargs=""+acc"" work.tb_gpmac 
+# Start time: 22:35:59 on May 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Error (suppressible): ../../tb_gpmac.sv(83): (vopt-7063) Failed to find 'r1' in hierarchical name 'dut.r1.reg_array'.
+#         Region: tb_gpmac
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_gpmac.do PAUSED at line 8
+do sim_gpmac.do
+# End time: 22:36:24 on May 18,2026, Elapsed time: 0:00:25
+# Errors: 1, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:36:25 on May 18,2026
+# vlog -reportprogress 300 -sv ../../gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module gpmac
+# 
+# Top level modules:
+# 	gpmac
+# End time: 22:36:25 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:36:25 on May 18,2026
+# vlog -reportprogress 300 -sv ../../tb_gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_gpmac
+# 
+# Top level modules:
+# 	tb_gpmac
+# End time: 22:36:25 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -voptargs=""+acc"" work.tb_gpmac 
+# Start time: 22:36:25 on May 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Error (suppressible): ../../tb_gpmac.sv(83): (vopt-7063) Failed to find 'reg_array' in hierarchical name 'dut.reg1.reg_array'.
+#         Region: tb_gpmac
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_gpmac.do PAUSED at line 8
+do sim_gpmac.do
+# End time: 22:36:59 on May 18,2026, Elapsed time: 0:00:34
+# Errors: 1, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:36:59 on May 18,2026
+# vlog -reportprogress 300 -sv ../../gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module gpmac
+# 
+# Top level modules:
+# 	gpmac
+# End time: 22:36:59 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 22:36:59 on May 18,2026
+# vlog -reportprogress 300 -sv ../../tb_gpmac.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_gpmac
+# 
+# Top level modules:
+# 	tb_gpmac
+# End time: 22:36:59 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -voptargs=""+acc"" work.tb_gpmac 
+# Start time: 22:37:00 on May 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv(13): (vopt-13314) Defaulting port 'data_in' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv(14): (vopt-13314) Defaulting port 'weight_in' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+# ** Note: (vopt-143) Recognized 1 FSM in module "memory_controller(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "window_controller(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "main_controller(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "tile_controller(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=3.
+# Loading sv_std.std
+# Loading work.tb_gpmac(fast)
+# Loading work.gpmac(fast)
+# Loading work.core_unit(fast)
+# Loading work.tile_controller(fast)
+# Loading work.window_controller(fast)
+# Loading work.tile_cache(fast)
+# Loading work.memory_controller(fast)
+# Loading work.bram_cache(fast)
+# Loading work.main_controller(fast)
+# Loading work.register_file(fast)
+# [110000] WRITE FROM UART-> Adress: 5 | Data: f0
+# [130000] WRITE FROM UART-> Adress: 6 | Data: f0
+# [150000] WRITE FROM UART-> Adress: 7 | Data: 0
+# [170000] WRITE FROM UART-> Adress: 9 | Data: e100
+# [190000] WRITE FROM UART-> Adress: 8 | Data: e124
+# [210000] WRITE FROM UART-> Adress: 2 | Data: 15
+# [230000] WRITE FROM UART-> Adress: 3 | Data: 0
+# [250000] WRITE FROM UART-> Adress: 4 | Data: 0
+# [270000] WRITE FROM UART-> Adress: 0 | Data: 1
+# Simulation completed.
+# Total writes:      55696, Errors found:          0
+# ** Note: $stop    : ../../tb_gpmac.sv(87)
+#    Time: 64158650 ns  Iteration: 2  Instance: /tb_gpmac
+# Break in Module tb_gpmac at ../../tb_gpmac.sv line 87
+do sim_top.do
+# End time: 23:04:22 on May 18,2026, Elapsed time: 0:27:22
+# Errors: 0, Warnings: 3
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 23:04:22 on May 18,2026
+# vlog -reportprogress 300 -sv ../../top.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:04:23 on May 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 23:04:23 on May 18,2026
+# vlog -reportprogress 300 -sv ../../tb_top.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+# End time: 23:04:23 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -L altera_mf_ver -L lpm_ver -voptargs=""+acc"" work.tb_top 
+# Start time: 23:04:23 on May 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Error (suppressible): ../../tb_top.sv(14): (vopt-2912) Port 'rst' not found in module 'top' (2nd connection).
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_top.do PAUSED at line 8
+do sim_top.do
+# End time: 23:05:57 on May 18,2026, Elapsed time: 0:01:34
+# Errors: 1, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 23:05:57 on May 18,2026
+# vlog -reportprogress 300 -sv ../../top.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:05:57 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 23:05:57 on May 18,2026
+# vlog -reportprogress 300 -sv ../../tb_top.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+# End time: 23:05:57 on May 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -L altera_mf_ver -L lpm_ver -voptargs=""+acc"" work.tb_top 
+# Start time: 23:05:57 on May 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2685) [TFMPC] - Too few port connections for 'ram_inst'.  Expected 23, found 9.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'addressstall_b'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'addressstall_a'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'byteena_b'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'byteena_a'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'aclr1'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'aclr0'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'clocken3'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'clocken2'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'clocken1'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'clocken0'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'clock1'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'rden_b'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/memory.sv(99): (vopt-2718) [TFMPC] - Missing connection for port 'rden_a'.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv(13): (vopt-13314) Defaulting port 'data_in' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+# ** Warning: C:/Users/ahmet/AppData/Local/quartus/Term_Project/core_unit.sv(14): (vopt-13314) Defaulting port 'weight_in' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+# ** Note: (vopt-143) Recognized 1 FSM in module "memory_controller(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "gpmac_uart_bridge(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "window_controller(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "main_controller(fast)".
+# ** Note: (vopt-143) Recognized 2 FSMs in module "uart_transceiver(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "tile_controller(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=18.
+# Loading sv_std.std
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.uart_transceiver(fast)
+# Loading work.gpmac_uart_bridge(fast)
+# Loading work.main_ram(fast)
+# Loading altera_mf_ver.altsyncram(fast)
+# Loading altera_mf_ver.altsyncram_body(fast)
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES(fast)
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION(fast)
+# Loading work.gpmac(fast)
+# Loading work.core_unit(fast)
+# Loading work.tile_controller(fast)
+# Loading work.window_controller(fast)
+# Loading work.tile_cache(fast)
+# Loading work.memory_controller(fast)
+# Loading work.bram_cache(fast)
+# Loading work.main_controller(fast)
+# Loading work.register_file(fast)
+# Warning: RAM block type is assumed as     AUTO
+# Time: 0  Instance: tb_top.dut.r1.ram_inst.m_default.altsyncram_inst
+# --------------------------------------------------
+# Top Module Simulation Started!
+# Stimulus Payload (Bytes): 370
+# Expected Results (Bytes): 144
+# --------------------------------------------------
+# [516780000] WRITE FROM UART-> Adress: 5 | Data: 10
+# [1037580000] WRITE FROM UART-> Adress: 6 | Data: 10
+# [1558380000] WRITE FROM UART-> Adress: 7 | Data: 0
+# [2079180000] WRITE FROM UART-> Adress: 9 | Data: 100
+# [2599980000] WRITE FROM UART-> Adress: 8 | Data: 164
+# [3120780000] WRITE FROM UART-> Adress: 2 | Data: 15
+# [3641580000] WRITE FROM UART-> Adress: 3 | Data: 0
+# [4162380000] WRITE FROM UART-> Adress: 4 | Data: 0
+# [31417580000] WRITE FROM UART-> Adress: 0 | Data: 1
+# 
+# ==================================================
+# >>> [31417580000] SUCCESS: START_SYS HARDWARE FLAG TRIGGERED! <<<
+# ==================================================
+# 
+# [31421800000] Data written. Waiting for GPMAC to start...
+# [31421800000] GPMAC started processing!
+# [31794180000] GPMAC successfully completed!
+# [32493580000] Requesting results via UART...
+# --------------------------------------------------
+# Simulation Completed.
+# >> TEST PASSED: ZERO ERRORS! <<
+# --------------------------------------------------
+# ** Note: $stop    : ../../tb_top.sv(159)
+#    Time: 44997200 ns  Iteration: 0  Instance: /tb_top
+# Break in Module tb_top at ../../tb_top.sv line 159
+# End time: 23:17:15 on May 18,2026, Elapsed time: 0:11:18
+# Errors: 0, Warnings: 18

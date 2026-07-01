@@ -1,0 +1,10 @@
+1 9 core_unit 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 532 0
+1 15 tile_controller 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 258 0
+1 17 window_controller 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 131072 0 351 0
+1 10 tile_cache 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 54 0
+1 17 memory_controller 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 464 0
+1 10 bram_cache 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 37 0
+1 15 main_controller 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 349 0
+1 13 register_file 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 166 0
+1 5 gpmac 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 131072 0 212 0
+1 8 tb_gpmac 4 fast 76 C:/Users/ahmet/AppData/Local/quartus/Term_Project/simulation/questa/rtl_work 0 0 0 0 234 0

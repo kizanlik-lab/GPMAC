@@ -1,0 +1,8 @@
+module top (
+		input  logic clk, rst,
+		
+		input  logic uart_rx,
+		output logic uart_tx
+
+
+);

@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at uart_transceiver.sv(9): object "rx_data" differs only in case from object "RX_DATA" in the same scope File: C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv Line: 9
+Info (10281): Verilog HDL Declaration information at uart_transceiver.sv(13): object "tx_data" differs only in case from object "TX_DATA" in the same scope File: C:/Users/ahmet/AppData/Local/quartus/Term_Project/uart_transceiver.sv Line: 13

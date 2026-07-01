@@ -1,0 +1,9 @@
+BEGIN 1:memory_controller:fast:work
+    state_reg :  1:tb_top:fast:work
+END 
+BEGIN 1:main_controller:fast:work
+    state_reg :  1:tb_top:fast:work
+END 
+BEGIN 1:register_file:fast:work
+    start_sys :  1:tb_top:fast:work
+END 

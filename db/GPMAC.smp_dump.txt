@@ -1,0 +1,82 @@
+
+State Machine - |top|gpmac:g1|main_controller:ctrl4|state_reg
+Name state_reg.UPDATE_COORDS state_reg.WAIT_MEM_RESULT state_reg.WAIT_WINDOW_CTRL state_reg.START_WINDOW_CTRL state_reg.WAIT_MEM_DATA state_reg.REQ_MEM_DATA state_reg.WAIT_MEM_WEIGHT state_reg.IDLE 
+state_reg.IDLE 0 0 0 0 0 0 0 0 
+state_reg.WAIT_MEM_WEIGHT 0 0 0 0 0 0 1 1 
+state_reg.REQ_MEM_DATA 0 0 0 0 0 1 0 1 
+state_reg.WAIT_MEM_DATA 0 0 0 0 1 0 0 1 
+state_reg.START_WINDOW_CTRL 0 0 0 1 0 0 0 1 
+state_reg.WAIT_WINDOW_CTRL 0 0 1 0 0 0 0 1 
+state_reg.WAIT_MEM_RESULT 0 1 0 0 0 0 0 1 
+state_reg.UPDATE_COORDS 1 0 0 0 0 0 0 1 
+
+State Machine - |top|gpmac:g1|memory_controller:ctrl3|state_reg
+Name state_reg.DONE_IMAGE state_reg.DONE_W state_reg.READ_W state_reg.READ_W_REQ state_reg.DONE state_reg.WRITE_RES state_reg.UPDATE_TILE state_reg.NEXT_ROW state_reg.PAD_ROW state_reg.READ state_reg.READ_REQ state_reg.CALC_ROW state_reg.IDLE 
+state_reg.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state_reg.CALC_ROW 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state_reg.READ_REQ 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state_reg.READ 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state_reg.PAD_ROW 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state_reg.NEXT_ROW 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state_reg.UPDATE_TILE 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state_reg.WRITE_RES 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state_reg.DONE 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state_reg.READ_W_REQ 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state_reg.READ_W 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state_reg.DONE_W 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.DONE_IMAGE 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |top|gpmac:g1|window_controller:ctrl2|state_reg
+Name state_reg.DONE state_reg.WAIT_TILE_CTRL state_reg.START_TILE_CTRL state_reg.CHECK state_reg.WRITE state_reg.FETCH state_reg.INIT_TILE state_reg.CHECK_WEIGHT state_reg.WRITE_WEIGHT state_reg.FETCH_WEIGHT state_reg.IDLE 
+state_reg.IDLE 0 0 0 0 0 0 0 0 0 0 0 
+state_reg.FETCH_WEIGHT 0 0 0 0 0 0 0 0 0 1 1 
+state_reg.WRITE_WEIGHT 0 0 0 0 0 0 0 0 1 0 1 
+state_reg.CHECK_WEIGHT 0 0 0 0 0 0 0 1 0 0 1 
+state_reg.INIT_TILE 0 0 0 0 0 0 1 0 0 0 1 
+state_reg.FETCH 0 0 0 0 0 1 0 0 0 0 1 
+state_reg.WRITE 0 0 0 0 1 0 0 0 0 0 1 
+state_reg.CHECK 0 0 0 1 0 0 0 0 0 0 1 
+state_reg.START_TILE_CTRL 0 0 1 0 0 0 0 0 0 0 1 
+state_reg.WAIT_TILE_CTRL 0 1 0 0 0 0 0 0 0 0 1 
+state_reg.DONE 1 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |top|gpmac:g1|tile_controller:ctrl1|state_reg
+Name state_reg.DONE state_reg.WAIT_PIPE state_reg.FEED_CORE state_reg.IDLE 
+state_reg.IDLE 0 0 0 0 
+state_reg.FEED_CORE 0 0 1 1 
+state_reg.WAIT_PIPE 0 1 0 1 
+state_reg.DONE 1 0 0 1 
+
+State Machine - |top|gpmac_uart_bridge:b1|state
+Name state.CFG_R_SEND state.CFG_R_LOAD state.CFG_R_WAIT state.CFG_R_ADDR state.RAM_R_SEND state.RAM_R_WAIT state.RAM_R_FETCH state.RAM_R_LEN state.RAM_R_ADDR state.CFG_W_DONE state.CFG_W_DATA state.CFG_W_ADDR state.RAM_W_DATA state.RAM_W_LEN state.RAM_W_ADDR state.IDLE state.CFG_R_TX_WAIT 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.RAM_W_ADDR 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 
+state.RAM_W_LEN 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 
+state.RAM_W_DATA 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 
+state.CFG_W_ADDR 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 
+state.CFG_W_DATA 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 
+state.CFG_W_DONE 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 
+state.RAM_R_ADDR 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 
+state.RAM_R_LEN 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 
+state.RAM_R_FETCH 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 
+state.RAM_R_WAIT 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 
+state.RAM_R_SEND 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 
+state.CFG_R_ADDR 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 
+state.CFG_R_WAIT 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 
+state.CFG_R_LOAD 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 
+state.CFG_R_SEND 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 
+state.CFG_R_TX_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+
+State Machine - |top|uart_transceiver:u1|tx_state
+Name tx_state.TX_STOP tx_state.TX_DATA tx_state.TX_START tx_state.TX_IDLE 
+tx_state.TX_IDLE 0 0 0 0 
+tx_state.TX_START 0 0 1 1 
+tx_state.TX_DATA 0 1 0 1 
+tx_state.TX_STOP 1 0 0 1 
+
+State Machine - |top|uart_transceiver:u1|rx_state
+Name rx_state.RX_STOP rx_state.RX_DATA rx_state.RX_START rx_state.RX_IDLE 
+rx_state.RX_IDLE 0 0 0 0 
+rx_state.RX_START 0 0 1 1 
+rx_state.RX_DATA 0 1 0 1 
+rx_state.RX_STOP 1 0 0 1 

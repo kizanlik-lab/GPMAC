@@ -1,0 +1,19 @@
+`timescale 1ns / 1ps
+
+module tb_top ();
+
+		logic clk;
+		logic rst;
+		logic uart_rx;
+		logic uart_tx;
+		
+		parameter CLK_FREQ  = 50_000_000;
+		parameter BAUD_RATE = 115200;
+		localparam BIT_PERIOD = (1_000_000_000) / BAUD_RATE;
+		
+		top dut (
+				.clk(clk),
+				.rst(rst),
+				.uart_rx(uart_rx),
+				.uart_tx(uart_tx)
+		);
