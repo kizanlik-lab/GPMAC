@@ -1,7 +1,7 @@
 # GPMAC: General Purpose Matrix Multiplier Coprocesser
 **Hacettepe University - ELE432 Advanced Digital Design Term Project**
 
-This repository contains the SystemVerilog implementation of an GPMAC. All of the RLT design and FPGA implementation done by owner of the repository
+This repository contains the SystemVerilog implementation of an GPMAC. All of the RLT design and FPGA implementation done by owner of the repository.
 
 ## Project Overview
 - A 3x3 4 stage pipelined MAC array Core Unit.
