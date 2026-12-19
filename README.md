@@ -1,4 +1,4 @@
-![GPMAC Block Diagram](./State Diagrams/gpmac.png)
+![GPMAC Block Diagram](./State%20Diagrams/gpmac.png)
 
 # GPMAC: General Purpose Matrix Multiplier Coprocessor
 **Hacettepe University - ELE432 Advanced Digital Design Term Project**
