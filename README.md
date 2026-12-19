@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./State%20Diagrams/gpmac.png" alt="GPMAC Block Diagram" width="520" />
 </p>
+
 # GPMAC: General Purpose Matrix Multiplier Coprocessor
 **Hacettepe University - ELE432 Advanced Digital Design Term Project**
 
